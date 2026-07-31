@@ -1,0 +1,10 @@
+{
+  "name": "creator-video-consumption-extension",
+  "private": true,
+  "version": "0.4.3",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-extension.js",
+    "test": "node --test"
+  }
+}

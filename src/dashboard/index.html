@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>创作者视频消费助手</title>
+    <link rel="stylesheet" href="dashboard.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand-block">
+          <div class="brand-line">
+            <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+            <p class="eyebrow">私人放映档案 / Local screening index</p>
+          </div>
+          <h1>把喜欢的创作者<br><span>一部一部看完。</span></h1>
+          <p class="intro">这里不推荐下一条视频，只记录你已经作出的选择。</p>
+        </div>
+        <div class="data-actions">
+          <button id="export">导出档案</button>
+          <label class="button button--primary">导入并覆盖<input id="import" type="file" accept="application/json"></label>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="summary-strip" aria-label="档案概览">
+        <div><strong id="active-count">0</strong><span>进行中的创作者</span></div>
+        <div><strong id="completed-count">0</strong><span>已经全部处理</span></div>
+        <div><strong id="video-count">0</strong><span>收录视频</span></div>
+      </section>
+      <section class="toolbar" aria-label="筛选档案">
+        <label class="search-field">
+          <span aria-hidden="true">⌕</span>
+          <input id="search" type="search" placeholder="按创作者名称查找">
+        </label>
+        <div class="select-group">
+          <select id="status-filter" aria-label="档案状态">
+            <option value="active">进行中</option>
+            <option value="completed">已完成</option>
+            <option value="archived">已归档</option>
+          </select>
+          <select id="sort" aria-label="排序方式">
+            <option value="recent">最近操作</option>
+            <option value="name">按名称</option>
+            <option value="progress">按已处理比例</option>
+          </select>
+        </div>
+      </section>
+      <p id="notice" role="status"></p>
+      <section id="creator-grid" class="creator-grid"></section>
+      <section id="empty" class="empty" hidden>
+        <span class="empty-frame" aria-hidden="true"></span>
+        <h2>这个档案架还是空的</h2>
+        <p>打开 Bilibili UP 主主页或 YouTube 频道，点击扩展图标加入第一份视频档案。</p>
+      </section>
+    </main>
+    <script type="module" src="dashboard.js"></script>
+  </body>
+</html>

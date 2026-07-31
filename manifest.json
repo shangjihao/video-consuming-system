@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "创作者视频消费助手",
+  "version": "0.4.3",
+  "description": "收藏 Bilibili UP 主和 YouTube 频道，标记并追踪视频处理进度。",
+  "permissions": ["tabs", "activeTab", "storage"],
+  "host_permissions": [
+    "https://space.bilibili.com/*",
+    "https://www.bilibili.com/*",
+    "https://api.bilibili.com/*",
+    "https://www.youtube.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "创作者视频消费助手",
+    "default_popup": "src/popup/popup.html"
+  },
+  "options_page": "src/dashboard/index.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://space.bilibili.com/*",
+        "https://www.bilibili.com/video/*",
+        "https://www.youtube.com/@*",
+        "https://www.youtube.com/channel/*",
+        "https://www.youtube.com/c/*",
+        "https://www.youtube.com/user/*",
+        "https://www.youtube.com/watch*"
+      ],
+      "js": ["src/content/content.js"],
+      "css": ["src/content/content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

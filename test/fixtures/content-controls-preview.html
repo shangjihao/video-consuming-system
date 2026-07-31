@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Creator page controls preview</title>
+    <link rel="stylesheet" href="../../src/content/content.css">
+    <style>
+      body { background: #fff; color: #18191c; font-family: sans-serif; margin: 0; padding: 36px; }
+      .demo-grid { display: grid; gap: 22px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: auto; max-width: 1050px; }
+      .demo-slot { min-width: 0; }
+      .cover { align-items: flex-end; aspect-ratio: 16/9; background: linear-gradient(135deg, #90b8c7, #263d4a); border-radius: 8px; color: white; display: flex; font-size: 12px; padding: 10px; }
+      h3 { font-size: 15px; margin: 9px 0 5px; }
+      .date { color: #9499a0; font-size: 12px; }
+    </style>
+  </head>
+  <body>
+    <section class="demo-grid">
+      <div class="demo-slot"><article class="demo-card">
+        <div class="cover">08:24</div><h3>如何把一个复杂项目讲清楚</h3><span class="date">2026-07-30</span>
+      </article><div class="cvc-video-controls" data-status="unmarked"><span class="cvc-status-readout" data-status="unmarked"><i></i><span>未标记</span></span><div class="cvc-status-actions"><button data-status="wanted" aria-pressed="false">想看</button><button data-status="skipped" aria-pressed="false">不想看</button><button data-status="watched" aria-pressed="false">看过</button></div></div></div>
+      <div class="demo-slot"><article class="demo-card">
+        <div class="cover">12:06</div><h3>一次关于长期创作的坦白局</h3><span class="date">2026-07-22</span>
+      </article><div class="cvc-video-controls" data-status="wanted"><span class="cvc-status-readout" data-status="wanted"><i></i><span>想看</span></span><div class="cvc-status-actions"><button data-status="wanted" aria-pressed="true">想看</button><button data-status="skipped" aria-pressed="false">不想看</button><button data-status="watched" aria-pressed="false">看过</button></div></div></div>
+      <div class="demo-slot"><article class="demo-card">
+        <div class="cover">19:40</div><h3>我的年度设备使用报告</h3><span class="date">2026-07-15</span>
+      </article><div class="cvc-video-controls" data-status="watched"><span class="cvc-status-readout" data-status="watched"><i></i><span>看过</span></span><div class="cvc-status-actions"><button data-status="wanted" aria-pressed="false">想看</button><button data-status="skipped" aria-pressed="false">不想看</button><button data-status="watched" aria-pressed="true">看过</button></div></div></div>
+    </section>
+    <aside class="cvc-toolbar">
+      <div class="cvc-toolbar__identity"><strong>放映档案</strong><span class="cvc-completion"><b>42%</b><span><i>52</i> / <i>124</i> 已处理</span></span></div>
+      <div class="cvc-toolbar__film"><span style="width:42%"></span></div>
+      <label class="cvc-toolbar__field"><span>只看</span><select><option>未标记 · 41</option></select></label>
+      <label class="cvc-toolbar__field"><span>顺序</span><select><option>最新优先</option></select></label>
+    </aside>
+  </body>
+</html>

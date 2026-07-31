@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>创作者视频消费助手</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="app-header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <div>
+            <p class="brand-kicker">放映档案</p>
+            <h1>视频清单</h1>
+          </div>
+        </div>
+        <button id="open-dashboard" class="dashboard-link">
+          管理中心 <span aria-hidden="true">↗</span>
+        </button>
+      </header>
+      <section id="loading" class="state-card">
+        <span class="scan-line" aria-hidden="true"></span>
+        <strong>正在读取当前页面</strong>
+        <p>确认这里是不是一位 UP 主的空间。</p>
+      </section>
+      <section id="unsupported" class="state-card state-card--empty" hidden>
+        <span class="empty-glyph" aria-hidden="true">□</span>
+        <strong>这里没有可加入的 UP 主</strong>
+        <p>打开 Bilibili UP 主主页、YouTube 频道或视频播放页后再试。</p>
+      </section>
+      <section id="creator" class="creator-card" hidden>
+        <div class="creator-row">
+          <img id="avatar" alt="">
+          <div class="creator-copy">
+            <span class="record-label">当前档案 · <i id="platform-label"></i></span>
+            <h2 id="name"></h2>
+            <p id="progress" class="progress-copy"></p>
+          </div>
+        </div>
+        <div class="film-progress" aria-hidden="true">
+          <span id="progress-bar"></span>
+        </div>
+        <p id="message" role="status"></p>
+        <button id="primary-action" class="primary"></button>
+      </section>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
